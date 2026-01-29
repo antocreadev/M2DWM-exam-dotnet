@@ -1,0 +1,11 @@
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/bin/Debug/net9.0/DataContracts.deps.json
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/bin/Debug/net9.0/DataContracts.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/bin/Debug/net9.0/DataContracts.pdb
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/DataContracts.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/DataContracts.AssemblyInfoInputs.cache
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/DataContracts.AssemblyInfo.cs
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/DataContracts.csproj.CoreCompileInputs.cache
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/DataContracts.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/refint/DataContracts.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/DataContracts.pdb
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/DataContracts/obj/Debug/net9.0/ref/DataContracts.dll

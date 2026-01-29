@@ -1,0 +1,14 @@
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.AssemblyInfoInputs.cache
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.AssemblyInfo.cs
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.csproj.CoreCompileInputs.cache
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Client
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Client.deps.json
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Client.runtimeconfig.json
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Client.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Client.pdb
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/refint/Client.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.pdb
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.genruntimeconfig.cache
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/ref/Client.dll
