@@ -103,9 +103,41 @@ namespace Host.Controllers
 
         // POST api/<ProjectsController>
         [HttpPost]
-        public void Post([FromBody] List<Project> projects)
+        public IActionResult Post([FromBody] List<Project> projects)
         {
-            Factory.Instance?.Save(projects);
+            if (projects == null || !projects.Any())
+                return BadRequest("La liste de projets ne peut pas être vide.");
+
+            var errors = new List<string>();
+            for (int i = 0; i < projects.Count; i++)
+            {
+                var p = projects[i];
+                if (string.IsNullOrWhiteSpace(p.ProjectName))
+                    errors.Add($"Projet[{i}] : 'ProjectName' est obligatoire.");
+
+                if (p.Links != null)
+                {
+                    for (int j = 0; j < p.Links.Count; j++)
+                    {
+                        var link = p.Links[j];
+                        if (string.IsNullOrWhiteSpace(link.AssociatedFunctoidName))
+                            errors.Add($"Projet[{i}].Links[{j}] : 'AssociatedFunctoidName' est obligatoire et ne peut pas être null.");
+                    }
+                }
+            }
+
+            if (errors.Any())
+                return BadRequest(new { message = "Erreurs de validation", errors });
+
+            try
+            {
+                Factory.Instance?.Save(projects);
+                return Ok(new { message = "Projets ajoutés avec succès.", count = projects.Count });
+            }
+            catch (Exception ex)
+            {
+                return StatusCode(500, new { message = "Erreur lors de la sauvegarde.", detail = ex.InnerException?.Message ?? ex.Message });
+            }
         }
     }
 }

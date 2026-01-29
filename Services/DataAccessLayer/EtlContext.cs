@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
 
 namespace Services.DataAccessLayer;
 
@@ -13,6 +14,20 @@ public partial class EtlContext : DbContext
     public EtlContext(DbContextOptions<EtlContext> options)
         : base(options)
     {
+    }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+    {
+        if (!optionsBuilder.IsConfigured)
+        {
+            var configuration = new ConfigurationBuilder()
+                .SetBasePath(AppContext.BaseDirectory)
+                .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
+                .Build();
+
+            var connectionString = configuration.GetConnectionString("EtlConnectionString");
+            optionsBuilder.UseSqlite(connectionString);
+        }
     }
 
     public virtual DbSet<Field> Fields { get; set; }
