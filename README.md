@@ -1,5 +1,17 @@
 # Examen ETL .NET 9 - Solution - Anthony Menghi
 
+
+# Capture d'ecran solution
+
+GET /api/Projects
+![alt text](p1.png)
+
+POST /api/Projects
+![alt text](p2.png)
+
+Méthode d'extension pour afficher la liste des projets (graphe complet avec toutes les propriétés affichées hiérarchiquement = indentation, dans la fenêtre console du client)
+
+![alt text](p3.png)
 ## Description du projet
 
 Solution .NET 9 composée de 5 projets utilisant le pattern **Abstract Factory**. C'est un ETL (Extract-Transform-Load) qui transforme des CSV via des "functoïds".
