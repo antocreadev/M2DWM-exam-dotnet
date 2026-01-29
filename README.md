@@ -393,3 +393,4 @@ Le client va :
 | `Host/Host.csproj` | Ajout package Microsoft.AspNetCore.OpenApi |
 | `Host/appsettings.json` | Chemin SQLite relatif |
 | `Host/Controllers/ProjectsController.cs` | Validation + gestion d'erreurs sur POST |
+# M2DWM-exam-dotnet
