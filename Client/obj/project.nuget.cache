@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "xQ3GcScgPaQ=",
+  "dgSpecHash": "LLv+VMX30hw=",
   "success": true,
   "projectFilePath": "/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/Client.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/antocreadev/.nuget/packages/flurl/4.0.0/flurl.4.0.0.nupkg.sha512",
+    "/Users/antocreadev/.nuget/packages/flurl.http/4.0.2/flurl.http.4.0.2.nupkg.sha512"
+  ],
   "logs": []
 }

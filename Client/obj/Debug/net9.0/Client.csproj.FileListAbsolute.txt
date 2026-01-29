@@ -12,3 +12,9 @@
 /Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.pdb
 /Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.genruntimeconfig.cache
 /Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/ref/Client.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.csproj.AssemblyReference.cache
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Flurl.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/Flurl.Http.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/DataContracts.dll
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/bin/Debug/net9.0/DataContracts.pdb
+/Users/antocreadev/Developer/dotnet-examen/SolutionExamen/Client/obj/Debug/net9.0/Client.csproj.Up2Date
